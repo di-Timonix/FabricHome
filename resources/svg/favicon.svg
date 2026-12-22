@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+    <defs>
+        <!-- Tłowo-szmaragdowe tło -->
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#142c22"/>
+            <stop offset="100%" stop-color="#07120e"/>
+        </linearGradient>
+        
+        <!-- Szmaragdowy akcent główny -->
+        <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#34d399"/>
+            <stop offset="100%" stop-color="#10b981"/>
+        </linearGradient>
+        
+        <!-- Stonowany akcent ramek -->
+        <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#10b981" stop-opacity="0.4"/>
+            <stop offset="100%" stop-color="#059669" stop-opacity="0.15"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Zaokrąglony Kontener (Squircle Icon) -->
+    <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="8"/>
+    
+    <!-- Dyskretna tarcza w tle -->
+    <path d="M 256,92 Q 360,110 360,210 C 360,315 256,380 256,396 C 256,380 152,315 152,210 Q 152,110 256,92 Z" fill="none" stroke="#10b981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+
+    <!-- Emblem: Nowoczesna Litera 'T' połączona z dziurką od klucza (Konto/Security) -->
+    <!-- Górny poprzeczny pas litery T -->
+    <path d="M 144,140 C 144,128 154,118 166,118 L 346,118 C 358,118 368,128 368,140 L 368,180 C 368,192 358,202 346,202 L 166,202 C 154,202 144,192 144,180 Z" fill="url(#emeraldGrad)"/>
+    
+    <!-- Pionowy trzon litery T schodzący w dół -->
+    <path d="M 216,190 L 296,190 L 296,316 C 296,338 278,356 256,356 C 234,356 216,338 216,316 Z" fill="url(#emeraldGrad)"/>
+    
+    <!-- Otwór dziurki od klucza wewnątrz trzonu -->
+    <circle cx="256" cy="246" r="24" fill="#07120e"/>
+    <path d="M 244,246 L 268,246 L 274,300 C 274,306 269,310 263,310 L 249,310 C 243,310 238,306 238,300 Z" fill="#07120e"/>
+    
+    <!-- Centralny zielonkawy punkt świetlny -->
+    <circle cx="256" cy="246" r="10" fill="#34d399"/>
+</svg>
